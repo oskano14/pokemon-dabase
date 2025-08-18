@@ -111,7 +111,7 @@ public function listInitial(Request $request, EntityManagerInterface $em, HttpCl
 
         $em->flush();
 
-        //On retourne maintenant tous les Pokémon présents en base
+        //On retourne maintenant tous les Pokémon présents en base pour confirmation
         $pokemons = $repo->findAll();
         $result = array_map(function (Pokemon $p) {
             return [
